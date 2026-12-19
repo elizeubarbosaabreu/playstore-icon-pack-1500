@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ícone geométrico">
+  <clipPath id="c"><rect width="512" height="512" rx="116"/></clipPath>
+  <rect width="512" height="512" rx="116" fill="#4C1D95"/>
+  <circle cx="256" cy="256" r="206" fill="#A78BFA" opacity="0.07"/>
+  <g clip-path="url(#c)" transform="rotate(30 256 256)"><line x1="256" y1="256" x2="303.7" y2="10.6" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="367.3" y2="47.9" stroke="#A78BFA" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="413.8" y2="99.8" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="440.4" y2="159.7" stroke="#A78BFA" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="446.8" y2="220.9" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="434.8" y2="277.0" stroke="#A78BFA" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="407.8" y2="323.1" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/><line x1="256" y1="256" x2="370.7" y2="355.7" stroke="#A78BFA" stroke-width="42" stroke-linecap="round"/></g>
+</svg>

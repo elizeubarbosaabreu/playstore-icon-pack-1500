@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ícone geométrico">
+  <clipPath id="c"><rect width="512" height="512" rx="116"/></clipPath>
+  <rect width="512" height="512" rx="116" fill="#78350F"/>
+  <circle cx="256" cy="256" r="206" fill="#FDE68A" opacity="0.07"/>
+  <g clip-path="url(#c)" transform="rotate(30 256 256)"><path d="M81.0 148 L231.0 256 L81.0 364" fill="none" stroke="#FFFFFF" stroke-width="36.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M147.7 148 L297.7 256 L147.7 364" fill="none" stroke="#FFFFFF" stroke-width="36.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M214.3 148 L364.3 256 L214.3 364" fill="none" stroke="#FDE68A" stroke-width="36.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M281.0 148 L431.0 256 L281.0 364" fill="none" stroke="#FFFFFF" stroke-width="36.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

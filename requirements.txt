@@ -1,0 +1,3 @@
+google-play-scraper<2
+cairosvg
+Pillow

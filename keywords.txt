@@ -1,0 +1,482 @@
+apps
+games
+jogos
+juegos
+social
+comunicação
+communication
+messenger
+chat
+video call
+chamada de vídeo
+sms
+dialer
+contatos
+email
+e-mail
+keyboard
+teclado
+launcher
+wallpaper
+papel de parede
+temas
+personalização
+browser
+navegador
+vpn
+antivirus
+cleaner
+otimizador
+file manager
+gerenciador de arquivos
+backup
+recovery
+emulador
+emulator
+speed test
+wifi
+hotspot
+bateria
+battery
+calculadora
+calculator
+scanner
+pdf
+documentos
+office
+word
+excel
+planilha
+apresentação
+slides
+notas
+notes
+agenda
+calendar
+lembretes
+tarefas
+to do list
+projetos
+kanban
+tradução
+translate
+dicionário
+idiomas
+aprender inglês
+duolingo
+espanhol
+curso
+cursos
+escola
+educação
+education
+sala de aula
+moodle
+enem
+concurso
+faculdade
+matemática
+física
+química
+biologia
+história
+geografia
+redação
+livro
+livros
+ebook
+kindle
+audiolivro
+audiobook
+biblioteca
+manga
+manhwa
+webtoon
+novel
+wattpad
+bíblia
+corão
+oração
+meditação
+yoga
+horóscopo
+tarô
+astrologia
+signo
+foto
+editar foto
+photo editor
+selfie
+filtro
+collage
+colagem
+câmera
+camera
+vídeo editor
+video editor
+capcut
+reels
+tiktok
+kwai
+likee
+youtube
+música
+musica
+music
+player
+spotify
+deezer
+soundcloud
+shazam
+podcast
+rádio
+radio
+streaming
+filme
+filmes
+série
+series
+netflix
+prime video
+disney
+hbo
+globoplay
+pluto tv
+plex
+vlc
+iptv
+torrent
+tv
+controle remoto
+cast
+smart tv
+notícias
+noticias
+news
+jornal
+esportes
+esporte
+futebol
+soccer
+nba
+wwe
+f1
+corrida
+cronômetro
+placar
+apostas
+bet
+casino
+slots
+lotería
+loteria
+poker
+jogo do bicho
+banco
+banking
+banco digital
+nubank
+itau
+bradesco
+caixa
+santander
+bbva
+paytm
+phonepe
+gpay
+google pay
+mercado pago
+picpay
+paypal
+cash app
+venmo
+carteira
+pix
+boleto
+pagamento
+investimento
+investing
+ações
+bolsa
+cripto
+bitcoin
+binance
+nft
+empréstimo
+crédito
+seguro
+imposto
+contabilidade
+nfe
+pdv
+estoque
+vendas
+loja
+shopping
+compras
+amazon
+aliexpress
+mercado livre
+shopee
+lazada
+tokopedia
+flipkart
+myntra
+magalu
+americanas
+olx
+classificados
+cupom
+desconto
+cashback
+promoções
+leilão
+delivery
+comida
+food
+ifood
+rappi
+swiggy
+zomato
+uber eats
+doordash
+menu
+receitas
+cozinha
+lista de compras
+mercado
+supermercado
+farmácia
+drogaria
+saúde
+health
+fitness
+academia
+treino
+corrida
+caminhada
+strava
+dieta
+emagrecer
+calorias
+sono
+ciclo menstrual
+gravidez
+bebê
+criança
+kids
+jogos infantis
+veterinário
+pets
+jardim
+plantas
+decoração
+moda
+roupas
+sapatos
+beleza
+maquiagem
+cabelo
+perfume
+barbeiro
+tatuagem
+namoro
+dating
+tinder
+relacionamento
+amizade
+chat random
+rede social
+facebook
+instagram
+twitter
+x
+threads
+snapchat
+pinterest
+reddit
+telegram
+signal
+discord
+twitch
+kick
+linkedin
+emprego
+vagas
+freelance
+currículo
+imóveis
+aluguel
+carro usado
+mapas
+maps
+gps
+waze
+navegação
+localizador
+rastreio
+life360
+transporte
+motorista
+taxi
+99
+uber
+carona
+bicicleta
+patinete
+metrô
+ônibus
+voo
+hotel
+airbnb
+booking
+trivago
+turismo
+viagem
+clima
+tempo
+weather
+notícias locais
+igreja
+doação
+ong
+clash of clans
+clash royale
+brawl stars
+coin master
+free fire
+free fire max
+pubg
+call of duty
+mobile legends
+honor of kings
+genshin impact
+roblox
+minecraft
+gta
+among us
+subway surfers
+temple run
+candy crush
+8 ball pool
+ludo king
+ludo
+rummy
+cricket
+pokemon go
+stumble guys
+geometry dash
+hill climb racing
+dr driving
+traffic rider
+asphalt
+need for speed
+fifa
+efootball
+dream league
+hay day
+the sims
+cooking
+restaurant
+hotel tycoon
+idle
+clicker
+tycoon
+tower defense
+survival
+zombie
+shooter
+sniper
+war
+strategy
+chess
+xadrez
+domino
+bingo
+solitaire
+paciência
+match 3
+bubble
+tetris
+sudoku
+crossword
+palavras
+forca
+trivia
+quiz
+drawing
+coloring
+colorir
+air conditioner
+ar condicionado
+casa inteligente
+smart home
+segurança
+câmera ip
+alarme
+pedômetro
+contador de passos
+meditação guiada
+bloqueador de chamadas
+recarga
+operadora
+internet
+4g
+dados
+sim
+esim
+notas fiscais
+assinatura digital
+autenticador
+2fa
+senhas
+password manager
+gerenciador de senhas
+clipboard
+screen recorder
+gravador de tela
+gravador de áudio
+transcrição
+transcribe
+ocr
+leitor de qr code
+código de barras
+nfc
+espelho
+smartwatch
+wear
+fone de ouvido
+bluetooth
+airpods
+compartilhamento
+send files
+transferência
+nearby
+gallery
+galeria
+fotos antigas
+restaurar fotos
+remover fundo
+upscale
+ia
+ai
+chatgpt
+assistente
+chatbot
+gemini
+copilot
+midjourney
+sticker
+figurinha
+emoji
+teclado gif
+legenda
+subtitles
+traduzir vídeo
+dublagem
+dub
+voice changer
+text to speech
+tts
+leitor de tela
+acessibilidade
