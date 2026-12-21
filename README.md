@@ -114,6 +114,17 @@ print(apps[0]["appId"], apps[0]["installsText"])
 
 Para regenerar tudo: `python3 build.py && python3 finish.py`.
 
+### APK de icon pack (instalável)
+
+`GeometricIcons-1500.apk` é um **pacote de ícones** no formato ADW/Nova, pronto para instalar e
+aplicar em launchers compatíveis (Nova, Lawnchair, Niagara, Action, Smart Launcher etc.). Contém
+os 1500 PNGs como drawables, `res/xml/appfilter.xml` (9300 mapeamentos: componentes reais de
+referência + varredura de atividades prováveis por package) e `res/xml/drawable.xml` para o
+seletor manual. Launchers de fábrica (Pixel/Samsung/Xiaomi) não suportam icon packs.
+
+Para regenerar o APK: `python3 build_apk.py` (requer JDK + Android SDK com build-tools 34 e
+platform android-34; assinado com keystore de depuração gerado em `build_android/debug.jks`).
+
 ## Licença e marcas
 
 - **Arte: MIT** — use, modifique e redistribua livremente (veja `LICENSE`).
